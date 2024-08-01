@@ -1,4 +1,4 @@
-# Welcome to the starknet-phone wiki!
+# Welcome to the `starknet-phone` wiki!
 - [x] [OnlyDust Project](https://app.onlydust.com/p/starknet-phone)
 - [x] [LICENSE](https://github.com/keep-starknet-strange/starknet-phone/blob/main/LICENSE)
 - [x] [CI](https://github.com/keep-starknet-strange/starknet-phone/actions/workflows/check.yml)
