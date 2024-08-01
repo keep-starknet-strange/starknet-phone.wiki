@@ -3,6 +3,7 @@
 - [x] [LICENSE](https://github.com/keep-starknet-strange/starknet-phone/blob/main/LICENSE)
 - [x] [CI](https://github.com/keep-starknet-strange/starknet-phone/actions/workflows/check.yml)
 - [x] [Docs](https://docs.starknetphone.xyz)
+- [x] [Telegram](https://t.me/+yxj2_4c1NT42MDVh)
 
 ## Community Call
 - Friday 14:30 UTC
